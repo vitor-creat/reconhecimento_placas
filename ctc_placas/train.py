@@ -29,6 +29,7 @@ import argparse
 from utils import save_model, load_model
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 parser = argparse.ArgumentParser(description='Treinar modelo CTC para reconhecimento de placas')
 parser.add_argument('--epochs', type=int, default=10, help='Número de épocas')
@@ -59,9 +60,10 @@ session_name = f"{timestamp}"
 log_file = f"{args.experiment_name}/{session_name}.log"
 
 detect_model = YOLO(Path(yolo_weights))
+
 =======
 detect_model = YOLO(Path(".", "ctc_placas",'detection', 'best.pt'))
->>>>>>> 3373b33 (adição do calculo da precisão, recall e f-score)
+>>>>>>> f31a4c5 (mudança no gitignore)
 data = sorted(glob.glob(os.path.join(ds_path, '*.jpg')))
 dataTxt = []
 for d in data:
