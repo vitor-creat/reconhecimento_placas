@@ -28,8 +28,6 @@ import argparse
 
 from utils import save_model, load_model
 
-<<<<<<< HEAD
-<<<<<<< HEAD
 
 parser = argparse.ArgumentParser(description='Treinar modelo CTC para reconhecimento de placas')
 parser.add_argument('--epochs', type=int, default=10, help='Número de épocas')
