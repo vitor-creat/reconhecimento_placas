@@ -6,6 +6,7 @@ from model import DigitModel, DigitModelV2
 from dataset import DatasetDigits
 from torch.optim import SGD
 from torch.nn import CrossEntropyLoss
+from sklearn.metrics import precision_recall_fscore_support
 import numpy as np
 import argparse
 import random
@@ -13,7 +14,7 @@ import matplotlib.pyplot as plt
 from tqdm import tqdm
 import datetime
 import sys
-
+import pandas as pd
 class Logger(object):
     def __init__(self, filename="default.log", stream=sys.stdout):
         self.terminal = stream
@@ -146,6 +147,14 @@ def main():
         listAccTrain = []
         listAccVal = []
 
+        listPrecisionTrain = []
+        listRecallTrain = []
+        listFbetaTrain = []
+
+        listPrecisionVal = []
+        listRecallVal = []
+        listFbetaVal = []
+                
         print(f"Treinamento iniciando com {len(files_train)} imagens de treino e {len(files_val)} imagens de validação.")
         print(f"Número de classes: {len(str2cls)}")
         print(f"Treinamento com {epocas} épocas.")
@@ -157,6 +166,14 @@ def main():
             totalLossVal = 0.0
             accuracyTotalVal = []
 
+            labelTrain = []
+            predTrain = []
+
+            labelVal = []
+            predVal = []
+
+            metrics_history = []
+            
             Cnn.train(True)
             iteration = 0
             pbar = tqdm(dataLoaderTrain, desc=f"epoca {epoca}")
@@ -171,10 +188,18 @@ def main():
                 scaler.update()
                 totalLossTrain += loss
                 predictions = torch.argmax(inferencia, dim=1)
-
                 tensorComparacao = predictions == label
-                accuracy = torch.sum(tensorComparacao) / batch_size
+
+                labelTrain.extend(label.detach().cpu().numpy())
+                predTrain.extend(predictions.detach().cpu().numpy())
+
+
+                # print(f"predição: {predictions}, Gabarito: {label}, Tensor Resultante: {tensorComparacao}")
+                # input()
+
+                accuracy = torch.sum(tensorComparacao).float().mean()
                 accuracyTotalTrain += accuracy
+                
                 iteration += 1
                 pbar.set_postfix(loss = f"{loss.item():.4}", acc = accuracy.item())
             
@@ -183,9 +208,14 @@ def main():
 
             accuracyTotalTrain /= len(dataLoaderTrain)
 
+            precisionTrain, recallTrain, fbetaTrain, _ = precision_recall_fscore_support(labelTrain, predTrain, average='macro')
+
             listLossTrain.append(totalLossTrain.item())
             listAccTrain.append(accuracyTotalTrain.item())
 
+            listPrecisionTrain.append(precisionTrain)
+            listRecallTrain.append(recallTrain)
+            listFbetaTrain.append(fbetaTrain)
 
             Cnn.eval()
             with torch.no_grad():
@@ -199,15 +229,37 @@ def main():
                     totalLossVal += loss
                     predictions = torch.argmax(inferencia, dim=1)
                     tensorComparacao = predictions == label
-                    accuracy = torch.sum(tensorComparacao)
+
+                    labelVal.extend(label.detach().cpu().numpy())
+                    predVal.extend(predictions.detach().cpu().numpy())
+                    
+                    accuracy = torch.sum(tensorComparacao).float().mean()
                     accuracyTotalVal.append(accuracy.item()) 
 
+            precisionVal, recallVal, fbetaVal, _ = precision_recall_fscore_support(labelVal, predVal)
             accuracyTotalVal = np.array(accuracyTotalVal).mean()
             totalLossVal = totalLossVal / len(dataLoaderVal)
 
             listAccVal.append(accuracyTotalVal)
             listLossVal.append(totalLossVal.item())
 
+            listPrecisionVal.append(precisionVal)
+            listRecallVal.append(recallVal)
+            listFbetaVal.append(fbetaVal)
+
+            metrics_history.append(
+                {
+                "epoca": epoca + 1,
+                "precision_train": precisionTrain,
+                "recall_train": recallTrain,
+                "fbeta_train": fbetaTrain,
+
+                "precision_val": precisionVal,
+                "recall_val": recallVal,
+                "fbeta_val": fbetaVal
+                }
+                )
+            pd.DataFrame(metrics_history).to_csv("metricas_treinamento.csv", index=False)
             lr_scheduler.step()
 
             if minLoss > totalLossVal:
