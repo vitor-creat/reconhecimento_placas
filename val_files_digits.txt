@@ -1,643 +1,643 @@
-/home/vitor/Documentos/CNN_letters_custom/P/aug4408_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10416_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-06 13-58-58.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10496_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4436_15.jpg
-/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-03-13 14-21-58.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10578_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4467_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-06 16-05-17.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10491_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/Z/Captura de tela de 2026-03-06 13-34-32.png
-/home/vitor/Documentos/CNN_letters_custom/F/Imagem colada.png
-/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-03-02 16-32-17.png
-/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-03-06 15-38-12.png
-/home/vitor/Documentos/CNN_letters_custom/5/Imagem colada (203).png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-02 17-29-37.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10190_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-06 14-44-35.png
-/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-02-27 17-23-18.png
-/home/vitor/Documentos/CNN_letters_custom/0/Imagem colada (179).png
-/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-13 15-32-01.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10333_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-06 15-23-00.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4386_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10454_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10827_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10567_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/X/Captura de tela de 2026-02-24 15-21-55.png
-/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-13 15-06-36.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4476_15.jpg
-/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-13 14-14-24.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10640_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10608_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10541_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10450_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/U/Captura de tela de 2026-02-24 15-26-50.png
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-02-24 15-05-31.png
-/home/vitor/Documentos/CNN_letters_custom/Y/Captura de tela de 2026-03-06 13-33-00.png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 14-59-39.png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-02-24 15-07-06.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10628_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10573_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 15-38-25.png
-/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-03-13 14-46-48.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10498_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-02 16-32-31.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10341_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-06 13-52-41.png
-/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-03-13 13-46-49.png
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-13 15-00-19.png
-/home/vitor/Documentos/CNN_letters_custom/J/Imagem colada (116).png
-/home/vitor/Documentos/CNN_letters_custom/S/Captura de tela de 2026-03-02 17-08-05.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4538_17.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10840_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/2/Imagem colada (77).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10252_1.jpg
-/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-03-13 14-35-35.png
-/home/vitor/Documentos/CNN_letters_custom/Q/Captura de tela de 2026-02-27 16-18-25.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10422_1.jpg
-/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-02 17-04-52.png
-/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-02 17-11-14.png
-/home/vitor/Documentos/CNN_letters_custom/9/Imagem colada (211).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10434_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10488_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/U/Imagem colada (4).png
-/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-03-13 15-04-31.png
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 14-05-40.png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-02-24 15-00-27.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 15-00-14.png
-/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-03-13 14-45-40.png
-/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-02-24 14-57-33.png
-/home/vitor/Documentos/CNN_letters_custom/D/Captura de tela de 2026-03-13 15-35-33.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 15-00-44.png
-/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-02-27 15-49-58.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10304_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/W/Captura de tela de 2026-02-24 15-14-45.png
-/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-03-13 15-22-02.png
-/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-03-06 13-32-48.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4368_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-02-27 15-23-08.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10271_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10189_8.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10673_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/I/Imagem colada (184).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10493_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10590_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/F/Imagem colada (19).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10777_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-03-13 15-24-32.png
-/home/vitor/Documentos/CNN_letters_custom/X/Imagem colada (102).png
-/home/vitor/Documentos/CNN_letters_custom/1/Imagem colada (84).png
-/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-06 13-51-40.png
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-06 14-12-49.png
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-06 13-55-28.png
-/home/vitor/Documentos/CNN_letters_custom/U/Captura de tela de 2026-03-06 15-02-24.png
-/home/vitor/Documentos/CNN_letters_custom/G/Imagem colada (87).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4561_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-02-24 14-59-38.png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 14-49-11.png
-/home/vitor/Documentos/CNN_letters_custom/H/Imagem colada (12).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10323_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-03-02 16-28-41.png
-/home/vitor/Documentos/CNN_letters_custom/H/Imagem colada (59).png
-/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-02-24 15-19-39.png
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-06 13-24-02.png
-/home/vitor/Documentos/CNN_letters_custom/U/Captura de tela de 2026-03-02 17-19-23.png
-/home/vitor/Documentos/CNN_letters_custom/C/Imagem colada (104).png
-/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-03-02 16-31-25.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10453_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/X/Captura de tela de 2026-02-27 16-54-45.png
-/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-03-06 14-39-10.png
-/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-06 15-14-44.png
-/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-13 14-34-51.png
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-02-24 15-03-51.png
-/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-03-02 16-37-34.png
-/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-13 14-45-43.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10596_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-02-27 15-45-49.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10283_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-02-27 17-06-27.png
-/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-02-24 15-18-13.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4380_19.jpg
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-13 15-05-25.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10313_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4465_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-03-02 16-31-13.png
-/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-06 13-16-15.png
-/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-13 14-39-33.png
-/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-13 15-22-09.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10616_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/D/Captura de tela de 2026-03-13 14-28-36.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10549_8.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10722_1.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10351_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/X/Captura de tela de 2026-03-06 14-40-32.png
-/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-02-24 14-59-33.png
-/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-03-13 14-35-37.png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-02-27 15-37-07.png
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-02-27 16-27-27.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4486_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4626_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/D/Captura de tela de 2026-03-06 14-48-05.png
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-02-27 16-50-10.png
-/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-02 17-06-57.png
-/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-13 14-52-10.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10699_8.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4534_13.jpg
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-02-27 17-31-07.png
-/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-06 13-17-52.png
-/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-03-06 13-31-23.png
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-06 15-13-54.png
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-02-24 15-14-53.png
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-06 16-27-55.png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-02 17-08-41.png
-/home/vitor/Documentos/CNN_letters_custom/X/Captura de tela de 2026-03-13 15-34-21.png
-/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-03-13 15-01-15.png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-02-24 15-07-44.png
-/home/vitor/Documentos/CNN_letters_custom/S/Captura de tela de 2026-03-13 13-58-06.png
-/home/vitor/Documentos/CNN_letters_custom/P/Imagem colada (30).png
-/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-03-13 15-15-25.png
-/home/vitor/Documentos/CNN_letters_custom/Z/Captura de tela de 2026-03-06 15-31-46.png
-/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-03-06 13-25-24.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4397_16.jpg
-/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-03-13 13-53-14.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 15-43-01.png
-/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-06 15-41-46.png
-/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-06 15-01-22.png
-/home/vitor/Documentos/CNN_letters_custom/T/Imagem colada (120).png
-/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-06 14-10-22.png
-/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-02-24 15-18-07.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10651_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4570_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-13 14-08-00.png
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-06 15-40-25.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10177_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-13 14-07-35.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4596_15.jpg
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-13 14-11-56.png
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-02-27 17-24-48.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10396_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10709_8.jpg
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-02-27 16-27-24.png
-/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-03-06 14-55-38.png
-/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-02-27 16-25-49.png
-/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-03-13 15-37-33.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10377_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-06 14-03-36.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10210_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-13 14-01-03.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10170_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4390_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/K/Imagem colada (3).png
-/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-06 15-26-43.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10130_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10664_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-06 14-17-11.png
-/home/vitor/Documentos/CNN_letters_custom/1/Imagem colada (148).png
-/home/vitor/Documentos/CNN_letters_custom/D/Captura de tela de 2026-03-13 15-29-45.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4499_18.jpg
-/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-02 17-22-21.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10737_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-13 14-43-11.png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-13 15-14-43.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4566_5.jpg
+/home/vitor/Documentos/CNN_letters_custom/J/Imagem colada (186).png
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-06 15-41-49.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10121_0.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4433_12.jpg
 /home/vitor/Documentos/CNN_letters_custom/P/aug10563_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/3/Imagem colada (201).png
-/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-03-06 15-26-30.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4383_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-06 15-13-44.png
-/home/vitor/Documentos/CNN_letters_custom/Q/Captura de tela de 2026-03-02 17-29-31.png
-/home/vitor/Documentos/CNN_letters_custom/0/Imagem colada (106).png
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-02-27 17-12-47.png
-/home/vitor/Documentos/CNN_letters_custom/5/Imagem colada (198).png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 15-33-39.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10676_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4544_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-03-13 14-37-46.png
-/home/vitor/Documentos/CNN_letters_custom/A/Imagem colada (163).png
-/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-13 15-13-04.png
-/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-02-27 16-14-57.png
-/home/vitor/Documentos/CNN_letters_custom/5/Imagem colada.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10363_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-03-02 17-18-01.png
-/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-02-27 15-43-05.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4378_17.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10846_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-03-06 15-30-45.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4479_18.jpg
-/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-06 13-51-44.png
-/home/vitor/Documentos/CNN_letters_custom/H/Imagem colada (86).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4423_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/Q/Imagem colada.png
-/home/vitor/Documentos/CNN_letters_custom/8/Imagem colada (109).png
-/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-13 15-14-35.png
-/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-06 15-05-39.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10620_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 16-10-20.png
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-02-27 15-56-57.png
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-02-24 15-06-21.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4443_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/U/Captura de tela de 2026-03-13 13-59-01.png
-/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-02 17-12-49.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10309_8.jpg
-/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-13 14-05-12.png
-/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-02-27 17-01-03.png
-/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-03-13 14-25-44.png
-/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-02-27 17-20-42.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4375_14.jpg
-/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-03-13 15-03-36.png
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-02-24 15-22-01.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4558_17.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10507_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/L/Imagem colada (185).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10257_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 14-27-43.png
-/home/vitor/Documentos/CNN_letters_custom/Z/Captura de tela de 2026-03-06 15-23-53.png
-/home/vitor/Documentos/CNN_letters_custom/L/Imagem colada (48).png
-/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-06 14-44-42.png
-/home/vitor/Documentos/CNN_letters_custom/L/Imagem colada (195).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10705_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-13 13-49-09.png
-/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-02-27 16-03-24.png
-/home/vitor/Documentos/CNN_letters_custom/U/Captura de tela de 2026-02-27 16-10-23.png
-/home/vitor/Documentos/CNN_letters_custom/J/Imagem colada (26).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10320_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-06 13-34-46.png
-/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-13 14-16-39.png
-/home/vitor/Documentos/CNN_letters_custom/I/Imagem colada (71).png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 13-50-21.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10527_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/Q/Captura de tela de 2026-02-24 15-15-08.png
-/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-02 16-45-32.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4426_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10850_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-02-24 15-02-33.png
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-02 16-52-56.png
-/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-03-06 16-10-11.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10532_1.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10687_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-03-06 14-54-36.png
-/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-03-13 14-33-39.png
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 15-07-42.png
-/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-02-24 15-24-48.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10700_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-02-24 15-05-29.png
-/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-13 14-10-23.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10595_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-02 17-25-25.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10295_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/4/Imagem colada (98).png
-/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-13 15-37-43.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10504_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-02-27 16-16-36.png
-/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-13 14-31-46.png
-/home/vitor/Documentos/CNN_letters_custom/3/Imagem colada.png
-/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-02-24 15-18-11.png
-/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-02-27 17-06-34.png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-02-24 15-23-29.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-02-24 14-57-03.png
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-02-27 16-38-37.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10178_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-06 15-47-51.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4631_10.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10335_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/V/Captura de tela de 2026-02-24 14-57-08.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 13-20-44.png
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-06 14-15-48.png
-/home/vitor/Documentos/CNN_letters_custom/6/Imagem colada (166).png
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-06 15-07-25.png
-/home/vitor/Documentos/CNN_letters_custom/Q/Captura de tela de 2026-03-06 14-17-02.png
-/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-03-13 14-31-35.png
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-02 17-28-52.png
-/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-02-24 15-04-11.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10408_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-03-06 15-24-41.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10792_1.jpg
-/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-02 17-06-14.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10447_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-06 15-31-54.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 15-31-55.png
-/home/vitor/Documentos/CNN_letters_custom/X/Captura de tela de 2026-03-06 15-41-53.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4491_10.jpg
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-02-27 15-30-34.png
-/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-02-24 15-05-48.png
-/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-13 14-32-54.png
-/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-02-27 16-37-01.png
-/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-06 14-51-44.png
-/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-13 14-41-24.png
-/home/vitor/Documentos/CNN_letters_custom/7/Imagem colada (103).png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-13 14-29-52.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-02-24 15-22-53.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10437_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-02-24 15-06-56.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10150_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/7/Imagem colada (197).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4638_17.jpg
-/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-02 17-26-12.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10231_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10844_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-02-27 16-13-04.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 14-10-48.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10553_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-02 16-38-04.png
-/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-06 14-43-45.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 16-07-51.png
-/home/vitor/Documentos/CNN_letters_custom/1/Imagem colada (2).png
-/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-02-27 15-53-15.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10164_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4372_11.jpg
-/home/vitor/Documentos/CNN_letters_custom/D/Captura de tela de 2026-03-06 16-06-33.png
-/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-13 14-06-23.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10217_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/1/Imagem colada (190).png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 15-02-22.png
-/home/vitor/Documentos/CNN_letters_custom/A/Imagem colada (76).png
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-02-24 15-00-50.png
-/home/vitor/Documentos/CNN_letters_custom/C/Imagem colada (4).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10412_1.jpg
-/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-13 13-47-54.png
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-02 17-09-56.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10452_1.jpg
-/home/vitor/Documentos/CNN_letters_custom/3/Imagem colada (60).png
-/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-02-24 14-58-34.png
-/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-06 14-11-37.png
-/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-02-27 15-40-08.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4421_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4636_15.jpg
-/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-06 15-30-41.png
-/home/vitor/Documentos/CNN_letters_custom/I/Imagem colada (72).png
-/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-06 13-35-53.png
-/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-02-24 15-04-44.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10580_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-02-27 15-58-48.png
-/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-13 15-37-46.png
-/home/vitor/Documentos/CNN_letters_custom/P/Imagem colada.png
-/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-13 15-22-28.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10629_8.jpg
-/home/vitor/Documentos/CNN_letters_custom/7/Imagem colada (171).png
-/home/vitor/Documentos/CNN_letters_custom/L/Imagem colada (17).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10501_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 14-40-52.png
-/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-13 13-48-57.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10726_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-06 15-39-20.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-02 17-09-32.png
-/home/vitor/Documentos/CNN_letters_custom/F/Imagem colada (50).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4510_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-13 14-25-51.png
-/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-02-24 15-23-03.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10666_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 13-19-49.png
-/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-03-13 14-11-36.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4366_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10460_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-02-27 17-05-57.png
-/home/vitor/Documentos/CNN_letters_custom/V/Captura de tela de 2026-02-27 15-53-40.png
-/home/vitor/Documentos/CNN_letters_custom/U/Imagem colada.png
-/home/vitor/Documentos/CNN_letters_custom/D/Captura de tela de 2026-03-06 16-02-57.png
-/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-02-24 15-01-21.png
-/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-06 13-38-15.png
-/home/vitor/Documentos/CNN_letters_custom/X/Captura de tela de 2026-03-06 15-42-46.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10353_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10719_8.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10166_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-13 14-05-31.png
-/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-13 15-25-54.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-02-24 15-18-19.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10461_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10355_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/0/Imagem colada (195).png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-02-27 15-44-54.png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 15-14-01.png
-/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-06 15-30-57.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4637_16.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10429_8.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4575_14.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10137_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/S/Captura de tela de 2026-03-13 15-36-22.png
-/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-06 15-39-14.png
-/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-03-06 15-50-58.png
-/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-02-24 15-03-54.png
-/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-06 14-07-38.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10730_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-03-02 16-39-02.png
-/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-03-13 14-44-00.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10694_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10265_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10766_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-02-27 15-26-20.png
-/home/vitor/Documentos/CNN_letters_custom/J/Imagem colada (209).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10502_1.jpg
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-06 14-39-13.png
-/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-13 15-36-30.png
-/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-03-02 16-46-25.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10411_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-06 13-37-21.png
-/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-03-13 15-32-13.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4451_10.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10158_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10196_5.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10735_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-06 15-02-44.png
 /home/vitor/Documentos/CNN_letters_custom/P/aug4564_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-02-27 15-51-55.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10393_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-02-24 15-15-19.png
-/home/vitor/Documentos/CNN_letters_custom/0/Imagem colada (122).png
-/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-02-27 16-25-46.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10589_8.jpg
-/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-06 16-23-02.png
-/home/vitor/Documentos/CNN_letters_custom/A/Imagem colada (24).png
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-02-24 15-04-52.png
-/home/vitor/Documentos/CNN_letters_custom/I/Imagem colada (179).png
-/home/vitor/Documentos/CNN_letters_custom/B/Imagem colada (177).png
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-13 14-23-05.png
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-06 15-24-59.png
-/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-03-13 15-15-35.png
-/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-03-13 14-45-47.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10531_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4488_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/K/Imagem colada (6).png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 14-03-30.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4444_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/5/Imagem colada (153).png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10759_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10128_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-06 13-48-44.png
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-02-24 15-23-31.png
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-13 15-13-04.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10456_5.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10524_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10761_0.jpg
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-02-24 15-00-42.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10825_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-02-27 16-07-00.png
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-02-24 15-02-19.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10253_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-06 14-09-37.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4466_5.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-02 17-07-11.png
 /home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-02-27 15-44-24.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10576_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4562_1.jpg
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-06 15-03-45.png
-/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-13 13-58-18.png
-/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-03-06 13-55-11.png
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-13 14-52-19.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10417_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4551_10.jpg
-/home/vitor/Documentos/CNN_letters_custom/0/Imagem colada (70).png
-/home/vitor/Documentos/CNN_letters_custom/S/Captura de tela de 2026-03-02 17-11-00.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10425_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10168_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-13 13-49-07.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4635_14.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10555_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/T/Imagem colada (5).png
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-02 17-01-42.png
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 15-01-17.png
-/home/vitor/Documentos/CNN_letters_custom/S/Captura de tela de 2026-03-02 16-37-29.png
-/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-06 13-31-01.png
-/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-02-27 16-38-47.png
-/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-02-24 15-03-02.png
-/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-06 16-07-32.png
-/home/vitor/Documentos/CNN_letters_custom/V/Captura de tela de 2026-03-06 15-06-55.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10583_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4427_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4545_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-02-24 15-26-26.png
-/home/vitor/Documentos/CNN_letters_custom/U/Captura de tela de 2026-02-24 15-04-47.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4410_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 15-17-20.png
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-02-27 17-19-55.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10638_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-06 15-03-56.png
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-02 16-33-58.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10413_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-13 15-05-19.png
-/home/vitor/Documentos/CNN_letters_custom/S/Captura de tela de 2026-03-06 14-38-54.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10444_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/L/Imagem colada (65).png
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-06 13-57-13.png
-/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-02-24 15-27-23.png
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-06 14-58-43.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 15-36-43.png
-/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-13 15-21-07.png
-/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-06 13-17-44.png
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-13 15-05-23.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-02-27 15-32-56.png
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-06 13-18-01.png
-/home/vitor/Documentos/CNN_letters_custom/3/Imagem colada (6).png
-/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-13 14-29-38.png
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-06 13-52-35.png
-/home/vitor/Documentos/CNN_letters_custom/3/Imagem colada (3).png
-/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-06 13-22-13.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10138_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4453_12.jpg
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 14-28-46.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10837_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4487_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10337_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4623_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 16-23-20.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 14-17-22.png
-/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-03-06 13-54-25.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10785_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/K/Imagem colada (2).png
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-13 15-21-17.png
-/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-03-02 16-36-47.png
-/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-13 15-31-51.png
-/home/vitor/Documentos/CNN_letters_custom/Q/Captura de tela de 2026-03-13 14-24-40.png
-/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-03-13 15-13-57.png
-/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-02-27 15-31-36.png
-/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-02-27 17-20-30.png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-02-24 15-07-28.png
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-02 17-14-35.png
-/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-13 13-59-16.png
-/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-06 15-24-03.png
-/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-02-24 15-03-11.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10211_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-13 14-01-11.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4640_19.jpg
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-06 14-00-45.png
-/home/vitor/Documentos/CNN_letters_custom/7/Imagem colada (110).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4600_19.jpg
-/home/vitor/Documentos/CNN_letters_custom/C/Imagem colada (202).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4508_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-13 13-46-53.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4496_15.jpg
-/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-02-24 15-04-54.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10564_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-13 14-09-31.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10325_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/S/Captura de tela de 2026-03-02 17-09-24.png
-/home/vitor/Documentos/CNN_letters_custom/H/Imagem colada (189).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10338_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-03-06 15-40-10.png
-/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-02-27 15-37-23.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10144_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-03-06 14-11-29.png
-/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-02-27 16-14-29.png
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-06 14-48-11.png
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-13 14-33-59.png
-/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-02-27 16-40-22.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10768_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10315_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-06 14-47-12.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4507_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10432_1.jpg
-/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-03-06 15-39-10.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10642_1.jpg
-/home/vitor/Documentos/CNN_letters_custom/4/Imagem colada (140).png
-/home/vitor/Documentos/CNN_letters_custom/2/Imagem colada.png
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-06 16-10-13.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 15-46-29.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4472_11.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10254_3.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4413_12.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10159_8.jpg
-/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-06 13-56-57.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10606_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10842_1.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10251_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/U/Captura de tela de 2026-03-06 13-31-14.png
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-13 15-25-58.png
-/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-03-06 14-07-59.png
-/home/vitor/Documentos/CNN_letters_custom/C/Imagem colada (206).png
-/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-02-24 15-24-59.png
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-02-24 15-27-31.png
-/home/vitor/Documentos/CNN_letters_custom/8/Imagem colada (161).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10643_2.jpg
-/home/vitor/Documentos/CNN_letters_custom/0/Imagem colada (65).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4502_1.jpg
-/home/vitor/Documentos/CNN_letters_custom/D/Captura de tela de 2026-03-13 15-36-40.png
-/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-06 13-57-35.png
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-02-24 15-03-19.png
-/home/vitor/Documentos/CNN_letters_custom/M/Imagem colada (56).png
-/home/vitor/Documentos/CNN_letters_custom/Q/Captura de tela de 2026-02-27 17-12-34.png
-/home/vitor/Documentos/CNN_letters_custom/P/Imagem colada (62).png
-/home/vitor/Documentos/CNN_letters_custom/Q/Captura de tela de 2026-03-13 13-46-35.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10298_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/Q/Captura de tela de 2026-03-06 13-55-23.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10789_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10169_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10136_5.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4492_11.jpg
+/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-03-13 15-19-40.png
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 15-26-48.png
+/home/vitor/Documentos/CNN_letters_custom/D/Captura de tela de 2026-03-06 16-02-57.png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-02 16-44-23.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-06 13-23-12.png
+/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-06 14-52-31.png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-02 16-41-20.png
+/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-02-24 14-59-05.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4431_10.jpg
 /home/vitor/Documentos/CNN_letters_custom/P/aug10156_5.jpg
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 15-00-33.png
-/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-02-27 16-00-36.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10375_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-13 14-14-41.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10278_7.jpg
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-02-27 15-32-24.png
-/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-13 14-16-52.png
-/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-03-13 15-10-56.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4627_6.jpg
-/home/vitor/Documentos/CNN_letters_custom/X/Captura de tela de 2026-02-27 15-56-40.png
-/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-13 14-21-01.png
-/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-06 14-55-32.png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-13 13-46-45.png
-/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-02-27 16-54-49.png
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-06 16-03-02.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10625_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug4401_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-02 17-16-10.png
-/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 14-58-50.png
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-02-24 15-18-16.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10310_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-02-24 15-26-13.png
-/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 15-25-54.png
-/home/vitor/Documentos/CNN_letters_custom/W/Captura de tela de 2026-03-06 15-49-12.png
-/home/vitor/Documentos/CNN_letters_custom/3/Imagem colada (20).png
-/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-13 15-02-11.png
-/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-13 15-01-19.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10600_9.jpg
-/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-03-13 14-29-43.png
-/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-06 13-51-47.png
-/home/vitor/Documentos/CNN_letters_custom/P/aug4470_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-06 15-37-28.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10815_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-02 16-39-50.png
+/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-06 14-10-22.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10297_6.jpg
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-02-24 15-07-48.png
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-06 16-02-54.png
+/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-03-02 17-08-14.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-13 14-27-36.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4422_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-02-27 15-48-19.png
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-06 15-00-40.png
+/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-02-24 15-24-07.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10584_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-02-27 16-13-04.png
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-02-27 15-30-11.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10620_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-03-02 16-54-12.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4382_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-02-27 16-33-31.png
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-13 14-01-11.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4636_15.jpg
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-06 15-47-51.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4608_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-02 17-22-32.png
+/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-13 15-03-46.png
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-13 15-03-41.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10581_0.jpg
+/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-03-02 17-05-59.png
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-06 15-16-44.png
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-02-24 15-24-00.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-02 17-01-42.png
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-02-27 16-52-18.png
+/home/vitor/Documentos/CNN_letters_custom/Q/Imagem colada (3).png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 14-06-45.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-02 17-01-46.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10164_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-02 17-19-40.png
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-02-27 15-58-25.png
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-06 15-15-58.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10505_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-03-13 15-00-09.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10637_6.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10397_6.jpg
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 15-02-22.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4461_0.jpg
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-06 15-36-30.png
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-02-27 16-34-35.png
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-02 16-54-07.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10552_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4449_8.jpg
 /home/vitor/Documentos/CNN_letters_custom/P/aug10466_5.jpg
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 15-03-38.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10317_6.jpg
+/home/vitor/Documentos/CNN_letters_custom/W/Captura de tela de 2026-03-13 14-41-21.png
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-13 15-24-42.png
+/home/vitor/Documentos/CNN_letters_custom/5/Imagem colada (4).png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10261_0.jpg
+/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-13 15-17-12.png
+/home/vitor/Documentos/CNN_letters_custom/Z/Captura de tela de 2026-03-13 14-37-54.png
+/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-13 14-01-06.png
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-13 14-16-39.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-13 14-45-50.png
+/home/vitor/Documentos/CNN_letters_custom/V/Captura de tela de 2026-02-27 15-53-40.png
+/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-03-13 13-50-23.png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-02-24 15-19-41.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4362_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-06 16-08-47.png
+/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-02-27 17-12-39.png
+/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-02 16-37-51.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10635_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-02-27 16-38-29.png
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-13 14-21-01.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10757_6.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/Imagem colada (122).png
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-02-27 16-03-03.png
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-02-24 15-03-02.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4543_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10712_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 14-15-42.png
+/home/vitor/Documentos/CNN_letters_custom/1/Imagem colada (99).png
+/home/vitor/Documentos/CNN_letters_custom/Q/Captura de tela de 2026-03-13 13-58-48.png
+/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-02 16-30-13.png
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-02-27 15-31-36.png
+/home/vitor/Documentos/CNN_letters_custom/7/Imagem colada (5).png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-02-24 15-21-57.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 15-00-33.png
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-13 14-24-35.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-02-27 17-01-12.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10420_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10699_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-02-27 15-22-14.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10426_5.jpg
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-06 13-31-29.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10802_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-02-27 16-25-46.png
+/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-02-27 16-12-46.png
+/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-02 16-35-39.png
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-13 15-32-51.png
+/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-02-27 17-14-11.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10603_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10224_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-02 17-26-33.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-13 15-29-40.png
+/home/vitor/Documentos/CNN_letters_custom/0/Imagem colada.png
+/home/vitor/Documentos/CNN_letters_custom/7/Imagem colada (197).png
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-13 15-34-23.png
+/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-13 14-14-45.png
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 16-26-20.png
+/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-02-27 16-52-25.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10689_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10698_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-02-24 15-24-59.png
+/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-02-24 15-24-51.png
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-06 13-23-48.png
+/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-02-27 17-14-27.png
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-06 16-01-59.png
+/home/vitor/Documentos/CNN_letters_custom/6/Imagem colada (143).png
+/home/vitor/Documentos/CNN_letters_custom/T/Imagem colada (80).png
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-06 15-05-39.png
+/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-02-27 16-38-44.png
+/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-03-02 16-29-56.png
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 14-49-11.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 13-20-44.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 13-38-34.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10306_5.jpg
+/home/vitor/Documentos/CNN_letters_custom/W/Captura de tela de 2026-02-27 16-34-48.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-06 16-06-42.png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 15-01-17.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10122_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-06 15-14-44.png
+/home/vitor/Documentos/CNN_letters_custom/R/Imagem colada (2).png
+/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-02-27 16-16-12.png
+/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-03-13 14-25-44.png
+/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-03-06 14-12-31.png
+/home/vitor/Documentos/CNN_letters_custom/L/Imagem colada.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-02-24 15-22-01.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10841_0.jpg
+/home/vitor/Documentos/CNN_letters_custom/S/Captura de tela de 2026-03-02 17-08-05.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4552_11.jpg
+/home/vitor/Documentos/CNN_letters_custom/M/Imagem colada (56).png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 15-30-02.png
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-02-27 16-39-57.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10627_6.jpg
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 14-17-22.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-06 15-13-56.png
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-13 15-20-53.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10343_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-13 14-20-11.png
+/home/vitor/Documentos/CNN_letters_custom/I/Imagem colada (199).png
+/home/vitor/Documentos/CNN_letters_custom/X/Imagem colada (175).png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10403_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10572_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4595_14.jpg
+/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-03-06 15-36-16.png
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-13 15-00-04.png
+/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-03-06 15-44-20.png
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-02-27 15-53-51.png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-02-24 15-02-37.png
+/home/vitor/Documentos/CNN_letters_custom/1/Imagem colada (2).png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10499_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/M/Imagem colada.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4421_0.jpg
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-06 14-07-38.png
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 15-38-25.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 14-23-14.png
+/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-06 16-03-05.png
+/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-06 15-40-25.png
+/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-02-27 15-32-24.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10512_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10739_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-02-24 15-18-07.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10752_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10243_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-13 14-40-37.png
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-02 17-29-37.png
+/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-13 14-11-46.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4470_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-13 15-12-12.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10538_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-02-27 16-51-16.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10391_0.jpg
+/home/vitor/Documentos/CNN_letters_custom/7/Imagem colada.png
+/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-03-13 14-33-39.png
+/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-02-27 16-11-21.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4414_13.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10300_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-06 15-01-41.png
+/home/vitor/Documentos/CNN_letters_custom/D/Captura de tela de 2026-03-06 13-42-59.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10375_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/S/Captura de tela de 2026-03-13 14-33-30.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10320_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-13 14-44-49.png
+/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-13 15-33-04.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10557_6.jpg
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-02 17-13-57.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4524_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/W/Captura de tela de 2026-03-13 14-40-11.png
+/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-03-13 15-18-27.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10622_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/Y/Imagem colada (93).png
+/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-03-13 14-45-47.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4538_17.jpg
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-13 15-32-21.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10582_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10516_5.jpg
+/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-02-27 17-31-02.png
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-13 15-00-19.png
+/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-13 14-25-58.png
+/home/vitor/Documentos/CNN_letters_custom/0/Imagem colada (179).png
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-02-27 17-00-44.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-13 15-34-31.png
+/home/vitor/Documentos/CNN_letters_custom/C/Imagem colada (31).png
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-02-24 14-58-31.png
+/home/vitor/Documentos/CNN_letters_custom/3/Imagem colada (28).png
+/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-03-06 14-58-47.png
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-02 17-11-06.png
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-02-27 15-54-12.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4499_18.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4520_19.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10368_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-13 15-17-23.png
+/home/vitor/Documentos/CNN_letters_custom/6/Imagem colada (25).png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 14-27-43.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10223_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-02-27 17-00-59.png
+/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-02-24 15-22-21.png
+/home/vitor/Documentos/CNN_letters_custom/Z/Captura de tela de 2026-02-24 15-22-25.png
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-02 17-26-12.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10528_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-13 15-08-21.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10405_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10834_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-02 17-11-12.png
+/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-02-24 15-05-34.png
+/home/vitor/Documentos/CNN_letters_custom/1/Imagem colada.png
+/home/vitor/Documentos/CNN_letters_custom/Y/Captura de tela de 2026-03-13 15-07-31.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 13-34-28.png
+/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-03-02 17-08-12.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10675_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-02-27 16-00-36.png
+/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-02-24 15-05-54.png
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-06 15-13-44.png
+/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-13 14-51-57.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10823_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-06 13-38-28.png
+/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-13 13-54-37.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4535_14.jpg
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-13 14-14-24.png
 /home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-03-02 16-52-52.png
-/home/vitor/Documentos/CNN_letters_custom/G/Imagem colada (142).png
-/home/vitor/Documentos/CNN_letters_custom/P/aug10711_0.jpg
-/home/vitor/Documentos/CNN_letters_custom/P/aug10605_4.jpg
-/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-02-24 15-14-52.png
-/home/vitor/Documentos/CNN_letters_custom/Q/Captura de tela de 2026-03-02 17-01-21.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10775_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-03-06 14-04-39.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10133_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-02-24 14-59-13.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4501_0.jpg
+/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-13 15-13-09.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 14-07-45.png
+/home/vitor/Documentos/CNN_letters_custom/F/Imagem colada (173).png
+/home/vitor/Documentos/CNN_letters_custom/I/Imagem colada.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4511_10.jpg
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-06 13-54-45.png
+/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-02-24 15-27-26.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4605_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4586_5.jpg
+/home/vitor/Documentos/CNN_letters_custom/U/Captura de tela de 2026-03-02 17-19-23.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10846_5.jpg
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 14-58-10.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 14-36-01.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10159_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10170_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10160_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4398_17.jpg
+/home/vitor/Documentos/CNN_letters_custom/3/Imagem colada.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4497_16.jpg
+/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-06 15-46-19.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10564_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-03-02 16-36-30.png
+/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-02-24 15-22-50.png
+/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-06 13-51-30.png
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-02-24 15-07-49.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10744_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10434_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10191_0.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4562_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10804_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/Q/Captura de tela de 2026-03-06 15-44-26.png
+/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-02-24 15-07-31.png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-06 15-42-05.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10763_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-13 15-36-34.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10477_6.jpg
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-06 14-12-49.png
+/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-03-13 15-32-13.png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 14-28-46.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10690_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10386_5.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4488_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4388_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-06 14-44-35.png
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-13 15-22-20.png
+/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-02-27 15-49-51.png
+/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-13 14-35-57.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4510_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/7/Imagem colada (67).png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 14-19-01.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10387_6.jpg
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-13 14-38-12.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 15-46-29.png
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-06 14-47-57.png
+/home/vitor/Documentos/CNN_letters_custom/D/Captura de tela de 2026-03-13 15-29-45.png
+/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-06 13-36-10.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10751_0.jpg
+/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-13 15-12-14.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10662_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-02 17-08-35.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4505_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-02-24 15-03-00.png
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-13 15-17-21.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10130_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/V/Captura de tela de 2026-03-06 14-49-00.png
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-02-27 16-40-32.png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 15-18-52.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 15-28-39.png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-02 16-42-23.png
+/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-03-06 13-34-37.png
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-13 14-33-01.png
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-06 14-39-01.png
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-13 15-22-14.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-06 14-03-47.png
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-02 17-06-14.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 15-43-01.png
+/home/vitor/Documentos/CNN_letters_custom/X/Captura de tela de 2026-02-27 16-54-45.png
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-06 16-24-14.png
+/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-13 14-14-49.png
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-13 14-16-52.png
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-02-27 16-36-45.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4372_11.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10222_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-13 14-56-50.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10322_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-03-13 14-41-16.png
+/home/vitor/Documentos/CNN_letters_custom/U/Captura de tela de 2026-02-27 15-42-32.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10787_6.jpg
+/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-13 15-27-22.png
+/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-03-02 16-44-05.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10615_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-02-27 16-21-03.png
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-02 17-28-49.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10464_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10648_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-03-06 13-22-07.png
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-02 16-35-24.png
+/home/vitor/Documentos/CNN_letters_custom/S/Captura de tela de 2026-03-02 16-39-47.png
+/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-06 16-23-55.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10337_6.jpg
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-02 17-06-57.png
+/home/vitor/Documentos/CNN_letters_custom/U/Imagem colada (3).png
+/home/vitor/Documentos/CNN_letters_custom/8/Imagem colada (108).png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10680_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10835_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/L/Imagem colada (48).png
+/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-02-27 15-34-30.png
+/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-02-27 15-56-46.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4391_10.jpg
+/home/vitor/Documentos/CNN_letters_custom/Q/Captura de tela de 2026-02-27 17-00-38.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4583_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-03-13 14-31-41.png
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-02-24 15-00-46.png
+/home/vitor/Documentos/CNN_letters_custom/Y/Captura de tela de 2026-03-06 14-40-36.png
+/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-02-27 16-21-30.png
+/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-02-24 15-05-24.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10263_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-13 14-19-39.png
+/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-06 13-58-53.png
+/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-03-02 17-19-14.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10555_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 15-03-44.png
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-13 14-38-05.png
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-06 15-47-44.png
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-02 17-11-14.png
+/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-03-13 15-01-15.png
+/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-06 14-05-31.png
+/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-13 14-02-26.png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 14-21-05.png
+/home/vitor/Documentos/CNN_letters_custom/S/Captura de tela de 2026-03-13 13-58-06.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10519_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 14-32-45.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10492_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/1/Imagem colada (47).png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10542_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-03-13 14-42-33.png
+/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-06 16-03-10.png
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-06 13-40-37.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10494_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/X/Captura de tela de 2026-03-06 13-41-34.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10677_6.jpg
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-13 13-53-44.png
+/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-13 14-31-50.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10214_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10448_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-13 13-54-50.png
+/home/vitor/Documentos/CNN_letters_custom/H/Captura de tela de 2026-03-06 13-50-03.png
+/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-03-13 15-05-18.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10656_5.jpg
+/home/vitor/Documentos/CNN_letters_custom/6/Imagem colada (166).png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10568_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4405_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-02-24 15-24-48.png
+/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-02-27 16-42-49.png
+/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-03-13 14-30-41.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4368_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-02-27 16-49-00.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10174_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10380_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10741_0.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4551_10.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10773_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4363_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4460_19.jpg
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 15-33-39.png
+/home/vitor/Documentos/CNN_letters_custom/P/Imagem colada (43).png
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-02-24 15-23-05.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10200_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-03-13 15-22-02.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10669_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10260_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10839_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4550_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-13 15-04-26.png
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-13 14-07-51.png
+/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-06 14-54-53.png
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-06 15-01-22.png
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 15-24-52.png
+/home/vitor/Documentos/CNN_letters_custom/T/Imagem colada (4).png
+/home/vitor/Documentos/CNN_letters_custom/9/Imagem colada (3).png
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-02 16-54-17.png
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-06 14-55-59.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-02-24 15-23-07.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10809_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10553_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-02-27 15-52-01.png
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-06 13-34-46.png
+/home/vitor/Documentos/CNN_letters_custom/P/Imagem colada (112).png
+/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-02 17-07-16.png
+/home/vitor/Documentos/CNN_letters_custom/S/Captura de tela de 2026-03-06 14-06-45.png
+/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-02-27 15-24-59.png
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-02-27 16-03-40.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10613_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10374_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-02-27 16-11-35.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10502_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 13-40-33.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4361_0.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4445_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-13 13-56-04.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10265_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-13 14-05-12.png
+/home/vitor/Documentos/CNN_letters_custom/X/Captura de tela de 2026-03-06 13-37-11.png
+/home/vitor/Documentos/CNN_letters_custom/U/Captura de tela de 2026-03-06 15-02-24.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4456_15.jpg
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-06 15-36-35.png
+/home/vitor/Documentos/CNN_letters_custom/W/Imagem colada.png
+/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-03-06 14-47-01.png
+/home/vitor/Documentos/CNN_letters_custom/4/Imagem colada (98).png
+/home/vitor/Documentos/CNN_letters_custom/U/Captura de tela de 2026-03-13 14-15-28.png
+/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-02-27 17-12-47.png
+/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-06 14-15-50.png
+/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-03-06 15-42-01.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10740_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-02 16-39-09.png
+/home/vitor/Documentos/CNN_letters_custom/K/Captura de tela de 2026-02-24 15-19-25.png
+/home/vitor/Documentos/CNN_letters_custom/5/Imagem colada (153).png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4419_18.jpg
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-02-24 15-03-17.png
+/home/vitor/Documentos/CNN_letters_custom/T/Imagem colada (2).png
+/home/vitor/Documentos/CNN_letters_custom/F/Captura de tela de 2026-03-06 15-14-58.png
+/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-02-27 16-57-42.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4590_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4639_18.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10792_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-06 16-26-08.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10789_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-06 15-40-15.png
+/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-02-27 15-53-59.png
+/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-06 13-57-13.png
+/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-03-13 15-18-48.png
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-13 13-48-57.png
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-02 16-33-32.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4471_10.jpg
+/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-13 15-28-35.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-06 13-20-58.png
+/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-03-06 13-37-08.png
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-13 15-05-13.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-02 17-09-50.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4519_18.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4390_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4613_12.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10207_6.jpg
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-02 16-41-29.png
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-06 15-16-04.png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 15-12-18.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 14-09-42.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10614_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/6/Imagem colada (2).png
+/home/vitor/Documentos/CNN_letters_custom/D/Captura de tela de 2026-02-27 16-52-10.png
+/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-06 14-12-58.png
+/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-02 17-13-50.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10844_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-13 15-32-01.png
+/home/vitor/Documentos/CNN_letters_custom/Q/Captura de tela de 2026-02-24 15-15-08.png
+/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-06 15-47-48.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10785_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 15-46-33.png
+/home/vitor/Documentos/CNN_letters_custom/8/Imagem colada (2).png
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-13 13-50-17.png
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-06 13-31-44.png
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-06 14-43-41.png
+/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-13 14-40-08.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10233_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/E/Captura de tela de 2026-02-27 16-03-33.png
+/home/vitor/Documentos/CNN_letters_custom/P/Captura de tela de 2026-03-13 15-37-38.png
+/home/vitor/Documentos/CNN_letters_custom/7/Imagem colada (2).png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10422_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-06 13-25-00.png
+/home/vitor/Documentos/CNN_letters_custom/X/Imagem colada.png
+/home/vitor/Documentos/CNN_letters_custom/H/Imagem colada (165).png
+/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-06 15-04-44.png
+/home/vitor/Documentos/CNN_letters_custom/R/Captura de tela de 2026-02-27 16-57-50.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-02-27 16-45-19.png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-03-13 13-46-57.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-02-27 16-07-09.png
+/home/vitor/Documentos/CNN_letters_custom/B/Captura de tela de 2026-03-02 17-19-32.png
+/home/vitor/Documentos/CNN_letters_custom/3/Captura de tela de 2026-03-13 15-11-07.png
+/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-02-27 17-03-07.png
+/home/vitor/Documentos/CNN_letters_custom/0/Captura de tela de 2026-03-06 15-51-16.png
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-02 17-28-38.png
+/home/vitor/Documentos/CNN_letters_custom/Q/Captura de tela de 2026-02-24 15-25-51.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10324_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4629_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10238_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10745_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-06 16-10-14.png
+/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-13 14-43-04.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4493_12.jpg
+/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-13 14-22-50.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10824_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-06 13-33-15.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4457_16.jpg
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-02-27 15-29-48.png
+/home/vitor/Documentos/CNN_letters_custom/5/Captura de tela de 2026-03-06 15-04-52.png
+/home/vitor/Documentos/CNN_letters_custom/6/Imagem colada (174).png
+/home/vitor/Documentos/CNN_letters_custom/I/Captura de tela de 2026-03-06 15-49-17.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10668_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-03-13 15-25-41.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4588_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/2/Captura de tela de 2026-03-02 16-37-46.png
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-02 17-25-14.png
+/home/vitor/Documentos/CNN_letters_custom/9/Imagem colada (127).png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10198_7.jpg
+/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-13 14-52-05.png
+/home/vitor/Documentos/CNN_letters_custom/M/Captura de tela de 2026-03-13 13-48-52.png
+/home/vitor/Documentos/CNN_letters_custom/9/Captura de tela de 2026-03-13 15-25-58.png
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-02-24 15-27-23.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug4582_1.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10210_9.jpg
+/home/vitor/Documentos/CNN_letters_custom/3/Imagem colada (60).png
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-02-24 15-07-02.png
+/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-06 14-11-37.png
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-13 14-28-42.png
+/home/vitor/Documentos/CNN_letters_custom/M/Imagem colada (194).png
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-06 14-55-43.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10153_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-02 17-19-29.png
+/home/vitor/Documentos/CNN_letters_custom/T/Captura de tela de 2026-03-02 16-42-05.png
+/home/vitor/Documentos/CNN_letters_custom/A/Captura de tela de 2026-03-13 15-22-28.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10833_2.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug4489_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/N/Captura de tela de 2026-03-06 15-16-38.png
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-02 17-26-27.png
+/home/vitor/Documentos/CNN_letters_custom/4/Captura de tela de 2026-03-06 16-05-41.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10275_4.jpg
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-03-06 16-10-20.png
+/home/vitor/Documentos/CNN_letters_custom/9/Imagem colada (210).png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10549_8.jpg
+/home/vitor/Documentos/CNN_letters_custom/9/Imagem colada (27).png
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-06 13-24-07.png
+/home/vitor/Documentos/CNN_letters_custom/8/Captura de tela de 2026-02-27 15-43-46.png
+/home/vitor/Documentos/CNN_letters_custom/H/Imagem colada (189).png
+/home/vitor/Documentos/CNN_letters_custom/J/Captura de tela de 2026-03-06 15-24-03.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10534_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-02-24 15-06-29.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10714_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/P/aug10507_6.jpg
+/home/vitor/Documentos/CNN_letters_custom/1/Captura de tela de 2026-03-13 14-46-46.png
+/home/vitor/Documentos/CNN_letters_custom/L/Captura de tela de 2026-03-06 14-44-42.png
+/home/vitor/Documentos/CNN_letters_custom/7/Captura de tela de 2026-02-27 17-20-35.png
+/home/vitor/Documentos/CNN_letters_custom/C/Captura de tela de 2026-03-06 13-16-08.png
+/home/vitor/Documentos/CNN_letters_custom/6/Captura de tela de 2026-03-02 16-44-12.png
+/home/vitor/Documentos/CNN_letters_custom/G/Captura de tela de 2026-03-13 14-27-12.png
+/home/vitor/Documentos/CNN_letters_custom/5/Imagem colada (198).png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10474_3.jpg
+/home/vitor/Documentos/CNN_letters_custom/D/Captura de tela de 2026-02-24 15-25-18.png
+/home/vitor/Documentos/CNN_letters_custom/P/aug10801_0.jpg
+/home/vitor/Documentos/CNN_letters_custom/1/Imagem colada (176).png

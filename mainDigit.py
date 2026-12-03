@@ -155,10 +155,12 @@ def main():
         listRecallVal = []
         listFbetaVal = []
                 
+        metrics_history = []
+        
         print(f"Treinamento iniciando com {len(files_train)} imagens de treino e {len(files_val)} imagens de validação.")
         print(f"Número de classes: {len(str2cls)}")
         print(f"Treinamento com {epocas} épocas.")
-
+        
         for epoca in range(epocas):
             
             totalLossTrain = 0.0
@@ -172,7 +174,7 @@ def main():
             labelVal = []
             predVal = []
 
-            metrics_history = []
+
             
             Cnn.train(True)
             iteration = 0
@@ -208,7 +210,7 @@ def main():
 
             accuracyTotalTrain /= len(dataLoaderTrain)
 
-            precisionTrain, recallTrain, fbetaTrain, _ = precision_recall_fscore_support(labelTrain, predTrain, average='macro')
+            precisionTrain, recallTrain, fbetaTrain, _ = precision_recall_fscore_support(labelTrain, predTrain, average='macro', zero_division=0)
 
             listLossTrain.append(totalLossTrain.item())
             listAccTrain.append(accuracyTotalTrain.item())
@@ -233,10 +235,11 @@ def main():
                     labelVal.extend(label.detach().cpu().numpy())
                     predVal.extend(predictions.detach().cpu().numpy())
                     
-                    accuracy = torch.sum(tensorComparacao).float().mean()
+                    accuracy = torch.sum(tensorComparacao) / batch_size
                     accuracyTotalVal.append(accuracy.item()) 
 
-            precisionVal, recallVal, fbetaVal, _ = precision_recall_fscore_support(labelVal, predVal)
+            precisionVal, recallVal, fbetaVal, _ = precision_recall_fscore_support(labelVal, predVal, average='macro', zero_division=0)
+
             accuracyTotalVal = np.array(accuracyTotalVal).mean()
             totalLossVal = totalLossVal / len(dataLoaderVal)
 
