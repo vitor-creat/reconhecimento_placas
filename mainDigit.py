@@ -34,8 +34,10 @@ def main():
     parser.add_argument("--epocas", required=False, type=int, default=16, help='Number of epochs for training (default: 16)')
     parser.add_argument("--lr", type=float, default=0.001, help='Learning rate for training (default: 0.001)')
     parser.add_argument("--batch",type=int, default=16, help='Batch size for training (default: 16)')
-    parser.add_argument("--fine_tuning", type=bool, default=False, help='Whether to perform fine-tuning on the model (default: False)')
+    parser.add_argument("--fine-tuning", type=bool, default=False, help='Whether to perform fine-tuning on the model (default: False)')
     parser.add_argument("--dataset-path", type=str, default="/home/vitor/Documentos/CNN_letters_custom", help='Path to the dataset directory')
+    parser.add_argument("--split-path", type=str, default='', required=True, help='Path to the split file (default: None)')
+    parser.add_argument("--str2cls-path", type=str, default='', required=True, help='Path to the str2cls file (default: None)')
     parser.add_argument("--session", type=str, default='', help='Session name for logging (default: timestamp)')
     parser.add_argument("--device", type=str, default='cuda', help='Device to use for training (default: cuda)')
     parser.add_argument("--num-workers", type=int, default=4, help='Number of workers for data loading (default: 4)')
@@ -68,37 +70,25 @@ def main():
     print(f"Logging to: {log_file}")
     print('='* 50)
 
-    digitsClass = []
-    file_list = []
-    str2cls = {}
-    for i, pastas in enumerate(os.listdir(datasetPath)):
-        for imgs in os.listdir(os.path.join(datasetPath, pastas)):
-            digitsClass.append(pastas)
-            file_list.append(os.path.join(datasetPath, pastas, imgs))
-            str2cls[pastas] = i
-            
-    file_list_tupla = list(zip(digitsClass, file_list))
-    random.shuffle(file_list_tupla)
+    files_pd_train = pd.read_csv(os.path.join(args.split_path, "train.csv"), dtype={"class_name": str})
+    files_pd_val = pd.read_csv(os.path.join(args.split_path, "val.csv"), dtype={"class_name": str})
+    str2cls_pd = pd.read_csv(args.str2cls_path, sep=":", header=None, dtype={0: str, 1: int})
 
-    
-    files_train = file_list_tupla[:int(len(file_list_tupla)*0.8)]
-    files_val = file_list_tupla[int(len(file_list_tupla)*0.8):]
+    str2cls = {str(row[0]): int(row[1]) for row in str2cls_pd.values}
+    digitsClass = str2cls_pd.values[:, 0]
+    files_train = [
+        (cls_name, os.path.join(datasetPath, rel_path))
+        for cls_name, rel_path in zip(files_pd_train["class_name"], files_pd_train["filepath"])
+    ]
+    files_val = [
+        (cls_name, os.path.join(datasetPath, rel_path))
+        for cls_name, rel_path in zip(files_pd_val["class_name"], files_pd_val["filepath"])
+    ]
 
-    if not os.path.exists("train_files.txt"):
-        with open ('train_files_digits.txt', "w") as f:
-            for file in files_train:
-                # print(file)
-                f.write(file[1] + '\n')
+    print(f'files_train: {len(files_train)}')
+    print(f'files_val: {len(files_val)}')
+    # input()
 
-    if not os.path.exists("val_files.txt"):
-        with open ('val_files_digits.txt', "w") as f:
-            for file in files_val:
-                f.write(file[1] + '\n')
-    
-    if not os.path.exists('str2cls.txt'):
-        with open('str2cls.txt', 'w') as f:
-            for key, value in str2cls.items():
-                f.write(f"{key}:{value}\n")
 
     if fine_tuning == False:
 
@@ -199,7 +189,7 @@ def main():
                 # print(f"predição: {predictions}, Gabarito: {label}, Tensor Resultante: {tensorComparacao}")
                 # input()
 
-                accuracy = torch.sum(tensorComparacao).float().mean()
+                accuracy = tensorComparacao.float().mean()
                 accuracyTotalTrain += accuracy
                 
                 iteration += 1
@@ -235,7 +225,9 @@ def main():
                     labelVal.extend(label.detach().cpu().numpy())
                     predVal.extend(predictions.detach().cpu().numpy())
                     
-                    accuracy = torch.sum(tensorComparacao) / batch_size
+                    # batch size de val e train são diferentes
+                    # accuracy = torch.sum(tensorComparacao) / batch_size
+                    accuracy = tensorComparacao.float().mean()
                     accuracyTotalVal.append(accuracy.item()) 
 
             precisionVal, recallVal, fbetaVal, _ = precision_recall_fscore_support(labelVal, predVal, average='macro', zero_division=0)
@@ -271,7 +263,7 @@ def main():
                     os.makedirs('best_model')
                 torch.save(Cnn.state_dict(), 'best_model/ModelDigit.pth')
                 print(f"Melhor modelo encontrado!!!")
-            print(f"acurácia validação: {accuracyTotalTrain.item():.4f}, Perda Total na validação {totalLossVal.item():.4f}")
+            print(f"acurácia validação: {accuracyTotalVal:.4f}, Perda Total na validação {totalLossVal.item():.4f}")
     
         x = range(epocas)
         x = list(x)
