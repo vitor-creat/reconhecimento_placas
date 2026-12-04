@@ -50,10 +50,12 @@ def main():
 
     
     #Parametros
+    datasetPath = args.dataset_path
     epocas = args.epocas
     learning_rate = args.lr
     batch_size = args.batch
     fine_tuning = args.fine_tuning
+    graphs_name = args.session
     minLoss = 5.0
 
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
@@ -258,14 +260,15 @@ def main():
                 "fbeta_val": fbetaVal
                 }
                 )
-            pd.DataFrame(metrics_history).to_csv("metricas_treinamento.csv", index=False)
+            os.makedirs("metricas", exist_ok=True)
+            pd.DataFrame(metrics_history).to_csv(f"metricas/csv/metricas_treinamento_{session_name}.csv", index=False)
             lr_scheduler.step()
 
             if minLoss > totalLossVal:
                 minLoss = totalLossVal
                 if not os.path.exists('best_model'):
                     os.makedirs('best_model')
-                torch.save(Cnn.state_dict(), 'best_model/ModelDigit.pth')
+                torch.save(Cnn.state_dict(), f'best_model/ModelDigit_{session_name}.pth')
                 print(f"Melhor modelo encontrado!!!")
             print(f"acurácia validação: {accuracyTotalVal:.4f}, Perda Total na validação {totalLossVal.item():.4f}")
     
@@ -275,43 +278,43 @@ def main():
         plt.plot(x, y)
         plt.title("Loss de treino")
         # plt.ylim(0,5)
-        plt.savefig(os.path.join(PATH_GRAFICOS, "treino",  "loss_de_treino.png"), dpi=300)
+        plt.savefig(os.path.join(PATH_GRAFICOS, "treino",  f"loss_de_treino_{graphs_name}.png"), dpi=300)
         plt.show()
 
         y_acc = list(listAccTrain)
         plt.plot(x,y_acc)
         plt.title("Acurácia de treino")
         
-        plt.savefig(os.path.join(PATH_GRAFICOS, "treino", "acc_de_treino.png"), dpi=300)
+        plt.savefig(os.path.join(PATH_GRAFICOS, "treino", f"acc_de_treino_{graphs_name}.png"), dpi=300)
         plt.show()
 
         y_LossTrain = list(listLossVal)
         plt.plot(x,y_LossTrain)
         plt.title("loss na validação")
         # plt.ylim(0,5)
-        plt.savefig(os.path.join(PATH_GRAFICOS, "treino", "loss_de_val.png"), dpi=300)
+        plt.savefig(os.path.join(PATH_GRAFICOS, "treino", f"loss_de_val_{graphs_name}.png"), dpi=300)
         plt.show()
 
         y_accVal = list(listAccVal)
         plt.plot(x,y_accVal)
         plt.title("Acurácia na validação")
-        plt.savefig(os.path.join(PATH_GRAFICOS, "treino", "acc_de_val.png"), dpi=300)
+        plt.savefig(os.path.join(PATH_GRAFICOS, "treino", f"acc_de_val_{graphs_name}.png"), dpi=300)
         plt.show()
         print(listAccVal)
 
-        with open('loss_treino.txt', 'w') as file:
+        with open(f'metricas/txts_metrics/loss_treino_{session_name}.txt', 'w') as file:
             for l in listLossTrain:
                 file.writelines(str(l))
 
-        with open('acc_treino.txt', 'w') as file:
+        with open(f'metricas/txts_metrics/acc_treino.txt_{session_name}.txt', 'w') as file:
             for l in listAccTrain:
                 file.writelines(str(l))
 
-        with open('loss_val.txt', 'w') as file:
+        with open(f'metricas/txts_metrics/loss_val.txt_{session_name}.txt', 'w') as file:
             for l in listLossVal:
                 file.writelines(str(l))
 
-        with open('acc_val.txt', 'w') as file:
+        with open(f'metricas/txts_metrics/acc_val.txt_{session_name}.txt', 'w') as file:
             for l in listAccVal:
                 file.writelines(str(l))
 
@@ -319,7 +322,7 @@ def main():
         import torch.nn as nn
 
         LoadModel = DigitModel()
-        LoadModel.load_state_dict(torch.load('best_model/ModelDigit.pth'))
+        LoadModel.load_state_dict(torch.load(f'best_model/ModelDigit_{session_name}.pth'))
 
         topclf = nn.Linear(128, len(str2cls))
         LoadModel.cls[4] = topclf
