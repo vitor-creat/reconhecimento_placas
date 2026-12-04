@@ -57,7 +57,6 @@ def main():
     fine_tuning = args.fine_tuning
     graphs_name = args.session
     minLoss = 5.0
-
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
     
     PATH_GRAFICOS = "grafico"
@@ -136,7 +135,7 @@ def main():
         lr_scheduler = torch.optim.lr_scheduler.StepLR(otimizador, step_size=max(1, args.epocas // 3), gamma=0.2)
 
         # escalador para o gradiente com precisão mista. Serve para diminuir a precisão, economizando memória. Permitindo batches maiores
-        scaler = torch.cuda.amp.GradScaler()
+        scaler = torch.amp.GradScaler("cuda")
 
         listLossTrain = []
         listLossVal = []
