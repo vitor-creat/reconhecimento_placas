@@ -34,8 +34,9 @@ def main():
     parser.add_argument("--epocas", required=False, type=int, default=16, help='Number of epochs for training (default: 16)')
     parser.add_argument("--lr", type=float, default=0.001, help='Learning rate for training (default: 0.001)')
     parser.add_argument("--batch",type=int, default=16, help='Batch size for training (default: 16)')
-    parser.add_argument("--fine-tuning", type=bool, default=False, help='Whether to perform fine-tuning on the model (default: False)')
-    parser.add_argument("--dataset-path", type=str, default="/home/vitor/Documentos/CNN_letters_custom", help='Path to the dataset directory')
+    parser.add_argument("--fine_tuning", type=bool, default=False, help='Whether to perform fine-tuning on the model (default: False)')
+    parser.add_argument("--model", type=str, default='', help="Identifies the model that will be used for fine-tuning.")
+    parser.add_argument("--dataset-path", type=str, default="/media/vitor/Dados/CNN_letters_custom_kfold", help='Path to the dataset directory')
     parser.add_argument("--split-path", type=str, default='', required=True, help='Path to the split file (default: None)')
     parser.add_argument("--str2cls-path", type=str, default='', required=True, help='Path to the str2cls file (default: None)')
     parser.add_argument("--session", type=str, default='', help='Session name for logging (default: timestamp)')
@@ -43,7 +44,10 @@ def main():
     parser.add_argument("--num-workers", type=int, default=4, help='Number of workers for data loading (default: 4)')
     args = parser.parse_args()
 
-    datasetPath = args.dataset_path
+    if args.fine_tuning and not args.model:
+        parser.error("The argument '--model' is required when the fine_tuning argument is used")
+
+
     
     #Parametros
     epocas = args.epocas
