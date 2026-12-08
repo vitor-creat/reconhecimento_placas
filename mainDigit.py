@@ -180,6 +180,7 @@ def main():
                 label = label.to(device)
                 inferencia = Cnn(image)
                 loss = criterio(inferencia, label)
+                loss_train = criterio(inferencia, label)
                 scaler.scale(loss).backward()
                 scaler.step(otimizador)
                 scaler.update()
@@ -195,6 +196,7 @@ def main():
                 # input()
 
                 accuracy = tensorComparacao.float().mean()
+                acc_train = tensorComparacao.float().mean()
                 accuracyTotalTrain += accuracy
                 
                 iteration += 1
@@ -223,6 +225,7 @@ def main():
 
                     inferencia = Cnn(image)
                     loss = criterio(inferencia, label)
+                    loss_val = criterio(inferencia, label)
                     totalLossVal += loss
                     predictions = torch.argmax(inferencia, dim=1)
                     tensorComparacao = predictions == label
@@ -233,6 +236,7 @@ def main():
                     # batch size de val e train são diferentes
                     # accuracy = torch.sum(tensorComparacao) / batch_size
                     accuracy = tensorComparacao.float().mean()
+                    acc_val = tensorComparacao.float().mean()
                     accuracyTotalVal.append(accuracy.item()) 
 
             precisionVal, recallVal, fbetaVal, _ = precision_recall_fscore_support(labelVal, predVal, average='macro', zero_division=0)
@@ -250,10 +254,14 @@ def main():
             metrics_history.append(
                 {
                 "epoca": epoca + 1,
+                "accuracy_train":acc_train.item(),
+                "loss_train":loss_train.item(),
                 "precision_train": precisionTrain,
                 "recall_train": recallTrain,
                 "fbeta_train": fbetaTrain,
 
+                "accuracy_train":acc_val.item(),
+                "loss_train":loss_val,
                 "precision_val": precisionVal,
                 "recall_val": recallVal,
                 "fbeta_val": fbetaVal
