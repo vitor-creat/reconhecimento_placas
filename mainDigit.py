@@ -261,7 +261,7 @@ def main():
                 "fbeta_train": fbetaTrain,
 
                 "accuracy_train":acc_val.item(),
-                "loss_train":loss_val,
+                "loss_train":loss_val.item(),
                 "precision_val": precisionVal,
                 "recall_val": recallVal,
                 "fbeta_val": fbetaVal
