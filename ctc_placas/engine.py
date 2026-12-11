@@ -7,9 +7,12 @@ from tqdm import tqdm
 import collections
 import numpy as np
 import matplotlib.pyplot as plt
+from sklearn.metrics import precision_recall_fscore_support
 import os
-
-from utils import save_model
+import pandas as pd
+import sys
+import datetime
+from utils import save_model, Logger
 
 class Engine:
     def __init__(self, model, optimizer, criterion, epochs=8, early_stop=False, device='cpu', mapping_inv=None, experiment_name=None):
@@ -22,7 +25,7 @@ class Engine:
         self.mapping_inv = mapping_inv
         self.val_vis = 'saved_images'
         self.experiment_name = experiment_name
-
+        self.metrics_history = []
         if not os.path.exists(self.val_vis):
             os.makedirs(self.val_vis)
 
@@ -40,7 +43,22 @@ class Engine:
         return decoded_preds
 
     def fit(self, dataloader, val_dataloader):
+        os.makedirs("logs", exist_ok=True)
+        timestamp = datetime.datetime.now().strftime("%Y-%m-%d_%H-%M-%S")
+        session_name = f"{self.experiment_name}_{timestamp}" if self.experiment_name else timestamp
+        log_file = f"logs/{self.experiment_name}.log"
+    
+        sys.stdout = Logger(log_file, sys.stdout)
+        sys.stderr = Logger(log_file, sys.stderr)
+        print(f"Starting training session: {session_name}")
+        print(f"Logging to: {log_file}")
+        print('='* 50)
         hist_loss = []
+        preds_train = []
+        labels_train = []
+
+        preds_val = []
+        labels_val = []
         for epoch in range(self.epochs):
             self.model.train()
             tk = tqdm(dataloader, total=len(dataloader))
@@ -61,20 +79,31 @@ class Engine:
                 self.optimizer.step()
 
                 self.prediction = self._decode_ctc(out, target)
+                                
+                print("out:", out.shape)                      # esperado (T, N, C)
+                print("target:", type(target), target.shape, target.dtype)
+                print("pred:", type(self.prediction))
+                if hasattr(self.prediction, "shape"):
+                    print("pred shape:", self.prediction.shape, self.prediction.dtype)
 
-                # print(self.prediction)
-                # print(target)
-                # input()
-
+                # olhe exemplos reais, não só shapes
+                print("target[0]:", target)
+                print("pred[0]:", self.prediction)
+                input()
                 acc = torch.sum(self.prediction == target) / target.numel()
                 acc_epoch.append(acc.item())
+                target = target.detach().cpu().numpy()
+                self.prediction = self.prediction.detach().cpu().numpy()
+
+                labels_train.extend(target)
+                preds_train.extend(self.prediction)
 
                 tk.set_postfix({'Epoch': epoch + 1, 'Loss': loss.item(), 'acc': acc.item()})
 
             totalLosstrain = np.array(loss_epoch).mean()
             accuracyTotalTrain = np.array(acc_epoch).mean()
             print(f'epoch loss: {totalLosstrain:.4f} | epoch acc: {accuracyTotalTrain:.4f}')
-
+            precision_train, recall_train, fbeta_train = precision_recall_fscore_support(labels_train, preds_train, zero_division=0, average="macro")()
             totalLossVal = 0.0
             totalAccVal = 0.0
             best_loss = float('inf')
@@ -86,16 +115,38 @@ class Engine:
                     image = image.to(self.device)
                     label = label.to(self.device)
                     
-                    outputs, loss = self.model(image, label, criterion=self.criterion)
+                    outputs, loss_val = self.model(image, label, criterion=self.criterion)
                     
-                    totalLossVal += loss.item()
-                    predictions = self._decode_ctc(outputs, label)
+                    totalLossVal += loss_val.item()
+                    predictions_val = self._decode_ctc(outputs, label)
 
-                    accuracy = torch.sum(predictions == label) / label.numel()
+                    
+                    accuracy = torch.sum(predictions_val == label) / label.numel()
                     totalAccVal += accuracy.item()
+                    label = label.detach().cpu().numpy()
+                    predictions_val = predictions_val.detach().cpu().numpy()
+
+                    labels_val.extend(label)
+                    preds_val.extend(predictions_val)
                     pbar.set_postfix(loss=f"{loss.item():.4f}", acc=accuracy.item())
-                
-            self.visualize_sample(image[0], predictions[0], epoch)
+            precision_val, recall_val, fbeta_val = precision_recall_fscore_support(labels_val, preds_val, zero_division=0, average="macro")
+            self.metrics_history.append({
+                "epoch": epoch + 1, 
+                "acc_train": acc.item(),
+                "loss_train": loss.item(),
+                "precision_train": precision_train,
+                "recall_train": recall_train,
+                "f1-Score_train": fbeta_train,
+
+                "acc_val": accuracy.item(),
+                "loss_val": loss_val.item(),
+                "precision_val": precision_val,
+                "recall_val": recall_val,
+                "f1-Score_val": fbeta_val,                
+            })
+            os.makedirs("metrics", exist_ok=True)
+            pd.DataFrame(self.metrics_history).to_csv(f"metrics/metricas_treinamento_{session_name}.csv", index=False)
+            self.visualize_sample(image[0], predictions_val[0], epoch)
 
             totalLossVal /= len(val_dataloader)
             totalAccVal /= len(val_dataloader)
