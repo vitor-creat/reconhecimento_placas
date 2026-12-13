@@ -59,7 +59,7 @@ log_file = f"{args.experiment_name}/{session_name}.log"
 
 detect_model = YOLO(Path(yolo_weights))
 
-detect_model = YOLO(Path(".", "ctc_placas",'detection', 'best.pt'))
+# detect_model = YOLO(Path(".", "ctc_placas",'detection', 'best.pt'))
 
 data = sorted(glob.glob(os.path.join(ds_path, '*.jpg')))
 dataTxt = []
