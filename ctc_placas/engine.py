@@ -12,6 +12,7 @@ import os
 import pandas as pd
 import sys
 import datetime
+import jiwer
 from utils import save_model, Logger
 
 class Engine:
@@ -79,7 +80,7 @@ class Engine:
                 self.optimizer.step()
 
                 self.prediction = self._decode_ctc(out, target)
-                                
+                '''                
                 print("out:", out.shape)                      # esperado (T, N, C)
                 print("target:", type(target), target.shape, target.dtype)
                 print("pred:", type(self.prediction))
@@ -87,14 +88,16 @@ class Engine:
                     print("pred shape:", self.prediction.shape, self.prediction.dtype)
 
                 # olhe exemplos reais, não só shapes
-                print("target[0]:", target)
-                print("pred[0]:", self.prediction)
+                print("target:", target)
+                print("pred:", self.prediction)
                 input()
+                '''
                 acc = torch.sum(self.prediction == target) / target.numel()
                 acc_epoch.append(acc.item())
-                target = target.detach().cpu().numpy()
-                self.prediction = self.prediction.detach().cpu().numpy()
 
+                target = [' '.join(str(x) for x in row) for row in target.detach().cpu().tolist()]
+                self.prediction = [' '.join(str(x) for x in row) for row in self.prediction.detach().cpu().tolist()]
+                output_train = jiwer.process_words(target, self.prediction)
                 labels_train.extend(target)
                 preds_train.extend(self.prediction)
 
@@ -103,7 +106,11 @@ class Engine:
             totalLosstrain = np.array(loss_epoch).mean()
             accuracyTotalTrain = np.array(acc_epoch).mean()
             print(f'epoch loss: {totalLosstrain:.4f} | epoch acc: {accuracyTotalTrain:.4f}')
-            precision_train, recall_train, fbeta_train = precision_recall_fscore_support(labels_train, preds_train, zero_division=0, average="macro")()
+            # calcula as metricas de precisão, recall e f1 score no treino
+            precision_train = output_train.hits / (output_train.hits + (output_train.substitutions + output_train.insertions))
+            recall_train = output_train.hits / (output_train.hits + output_train.substitutions + output_train.deletions)
+            f1_score_train = precision_train * recall_train / (precision_train + recall_train)
+
             totalLossVal = 0.0
             totalAccVal = 0.0
             best_loss = float('inf')
@@ -123,26 +130,29 @@ class Engine:
                     
                     accuracy = torch.sum(predictions_val == label) / label.numel()
                     totalAccVal += accuracy.item()
-                    label = label.detach().cpu().numpy()
-                    predictions_val = predictions_val.detach().cpu().numpy()
-
+                    label = [' '.join(str(x) for x in row) for row in label.detach().cpu().tolist()]
+                    predictions_val = [' '.join(str(x) for x in row) for row in predictions_val.detach().cpu().tolist()]
+                    output_val = jiwer.process_words(label, predictions_val)
                     labels_val.extend(label)
                     preds_val.extend(predictions_val)
                     pbar.set_postfix(loss=f"{loss.item():.4f}", acc=accuracy.item())
-            precision_val, recall_val, fbeta_val = precision_recall_fscore_support(labels_val, preds_val, zero_division=0, average="macro")
+            # calcula as metricas de precisão, recall e f1 score na validação
+            precision_val = output_val.hits / (output_val.hits + (output_val.substitutions + output_val.insertions))
+            recall_val = output_val.hits / (output_val.hits + output_val.substitutions + output_val.deletions)
+            f1_score_val = precision_val * recall_val / (precision_val + recall_val)
             self.metrics_history.append({
                 "epoch": epoch + 1, 
                 "acc_train": acc.item(),
                 "loss_train": loss.item(),
                 "precision_train": precision_train,
                 "recall_train": recall_train,
-                "f1-Score_train": fbeta_train,
+                "f1-Score_train": f1_score_train,
 
                 "acc_val": accuracy.item(),
                 "loss_val": loss_val.item(),
                 "precision_val": precision_val,
                 "recall_val": recall_val,
-                "f1-Score_val": fbeta_val,                
+                "f1-Score_val": f1_score_val,                
             })
             os.makedirs("metrics", exist_ok=True)
             pd.DataFrame(self.metrics_history).to_csv(f"metrics/metricas_treinamento_{session_name}.csv", index=False)
