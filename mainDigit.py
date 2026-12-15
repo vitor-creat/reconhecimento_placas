@@ -1,8 +1,9 @@
+from os import makedirs
 import os
 import torch
 from torchvision.transforms import v2
 from torch.utils.data import DataLoader
-from model import DigitModel, DigitModelV2
+from model import DigitModel, DigitModelV2, DigitModelV4
 from dataset import DatasetDigits
 from torch.optim import SGD
 from torch.nn import CrossEntropyLoss
@@ -126,8 +127,8 @@ def main():
         dataLoaderTrain = DataLoader(datasetTrain, batch_size, num_workers=args.num_workers, pin_memory=True, shuffle=True, drop_last=True)
         dataLoaderVal = DataLoader(datasetVal, 1, num_workers=args.num_workers, pin_memory=True, shuffle=False)
 
-        Cnn = DigitModelV2(n_classes=len(str2cls))
-        image, label = next(iter(dataLoaderTrain))
+        Cnn = DigitModelV4(n_classes=len(str2cls))
+        # image, label = next(iter(dataLoaderTrain))
 
         Cnn = Cnn.to(device)
         criterio = CrossEntropyLoss().to(device)
@@ -135,7 +136,8 @@ def main():
         lr_scheduler = torch.optim.lr_scheduler.StepLR(otimizador, step_size=max(1, args.epocas // 3), gamma=0.2)
 
         # escalador para o gradiente com precisão mista. Serve para diminuir a precisão, economizando memória. Permitindo batches maiores
-        scaler = torch.amp.GradScaler("cuda")
+        use_amp = device.type == "cuda"
+        scaler = torch.amp.GradScaler("cuda", enabled=use_amp)
 
         listLossTrain = []
         listLossVal = []
@@ -160,7 +162,7 @@ def main():
             
             totalLossTrain = 0.0
             accuracyTotalTrain = 0.0
-            totalLossVal = 0.0
+            totalLossVal = []
             accuracyTotalVal = []
 
             labelTrain = []
@@ -169,48 +171,39 @@ def main():
             labelVal = []
             predVal = []
 
-
-            
             Cnn.train(True)
-            iteration = 0
             pbar = tqdm(dataLoaderTrain, desc=f"epoca {epoca}")
             for (image, label) in pbar:
                 otimizador.zero_grad()
                 image = image.to(device)
                 label = label.to(device)
-                inferencia = Cnn(image)
-                loss = criterio(inferencia, label)
-                loss_train = criterio(inferencia, label)
+                with torch.amp.autocast(device.type, enabled=use_amp):
+                    inferencia = Cnn(image)
+                    loss = criterio(inferencia, label)
                 scaler.scale(loss).backward()
                 scaler.step(otimizador)
                 scaler.update()
-                totalLossTrain += loss
+
+                loss_item = loss.item()
+                totalLossTrain += loss_item
                 predictions = torch.argmax(inferencia, dim=1)
                 tensorComparacao = predictions == label
 
                 labelTrain.extend(label.detach().cpu().numpy())
                 predTrain.extend(predictions.detach().cpu().numpy())
 
-
-                # print(f"predição: {predictions}, Gabarito: {label}, Tensor Resultante: {tensorComparacao}")
-                # input()
-
-                accuracy = tensorComparacao.float().mean()
-                acc_train = tensorComparacao.float().mean()
+                accuracy = tensorComparacao.float().mean().item()
                 accuracyTotalTrain += accuracy
-                
-                iteration += 1
-                pbar.set_postfix(loss = f"{loss.item():.4}", acc = accuracy.item())
-            
+
+                pbar.set_postfix(loss=f"{loss_item:.4f}", acc=f"{accuracy:.4f}")
 
             totalLossTrain /= len(dataLoaderTrain)
-
             accuracyTotalTrain /= len(dataLoaderTrain)
 
             precisionTrain, recallTrain, fbetaTrain, _ = precision_recall_fscore_support(labelTrain, predTrain, average='macro', zero_division=0)
 
-            listLossTrain.append(totalLossTrain.item())
-            listAccTrain.append(accuracyTotalTrain.item())
+            listLossTrain.append(totalLossTrain)
+            listAccTrain.append(accuracyTotalTrain)
 
             listPrecisionTrain.append(precisionTrain)
             listRecallTrain.append(recallTrain)
@@ -223,29 +216,27 @@ def main():
                     image = image.to(device)
                     label = label.to(device)
 
-                    inferencia = Cnn(image)
-                    loss = criterio(inferencia, label)
-                    loss_val = criterio(inferencia, label)
-                    totalLossVal += loss
+                    with torch.amp.autocast(device.type, enabled=use_amp):
+                        inferencia = Cnn(image)
+                        loss = criterio(inferencia, label)
+
+                    totalLossVal.append(loss.item())
                     predictions = torch.argmax(inferencia, dim=1)
                     tensorComparacao = predictions == label
 
                     labelVal.extend(label.detach().cpu().numpy())
                     predVal.extend(predictions.detach().cpu().numpy())
-                    
-                    # batch size de val e train são diferentes
-                    # accuracy = torch.sum(tensorComparacao) / batch_size
-                    accuracy = tensorComparacao.float().mean()
-                    acc_val = tensorComparacao.float().mean()
-                    accuracyTotalVal.append(accuracy.item()) 
+
+                    accuracy = tensorComparacao.float().mean().item()
+                    accuracyTotalVal.append(accuracy)
 
             precisionVal, recallVal, fbetaVal, _ = precision_recall_fscore_support(labelVal, predVal, average='macro', zero_division=0)
 
             accuracyTotalVal = np.array(accuracyTotalVal).mean()
-            totalLossVal = totalLossVal / len(dataLoaderVal)
+            totalLossVal = np.array(totalLossVal).mean()
 
             listAccVal.append(accuracyTotalVal)
-            listLossVal.append(totalLossVal.item())
+            listLossVal.append(totalLossVal)
 
             listPrecisionVal.append(precisionVal)
             listRecallVal.append(recallVal)
@@ -253,21 +244,21 @@ def main():
 
             metrics_history.append(
                 {
-                "epoca": epoca + 1,
-                "accuracy_train":acc_train.item(),
-                "loss_train":loss_train.item(),
-                "precision_train": precisionTrain,
-                "recall_train": recallTrain,
-                "fbeta_train": fbetaTrain,
-
-                "accuracy_train":acc_val.item(),
-                "loss_train":loss_val.item(),
-                "precision_val": precisionVal,
-                "recall_val": recallVal,
-                "fbeta_val": fbetaVal
+                    "epoca": epoca + 1,
+                    "accuracy_train": accuracyTotalTrain,
+                    "loss_train": totalLossTrain,
+                    "precision_train": precisionTrain,
+                    "recall_train": recallTrain,
+                    "fbeta_train": fbetaTrain,
+                    "accuracy_val": accuracyTotalVal,
+                    "loss_val": totalLossVal,
+                    "precision_val": precisionVal,
+                    "recall_val": recallVal,
+                    "fbeta_val": fbetaVal,
                 }
-                )
-            os.makedirs("metricas", exist_ok=True)
+            )
+            os.makedirs("metricas/csv", exist_ok=True)
+            os.makedirs("metricas/txts_metrics", exist_ok=True)
             pd.DataFrame(metrics_history).to_csv(f"metricas/csv/metricas_treinamento_{session_name}.csv", index=False)
             lr_scheduler.step()
 
@@ -311,19 +302,19 @@ def main():
 
         with open(f'metricas/txts_metrics/loss_treino_{session_name}.txt', 'w') as file:
             for l in listLossTrain:
-                file.writelines(str(l))
+                file.write(f"{l}\n")
 
-        with open(f'metricas/txts_metrics/acc_treino.txt_{session_name}.txt', 'w') as file:
+        with open(f'metricas/txts_metrics/acc_treino_{session_name}.txt', 'w') as file:
             for l in listAccTrain:
-                file.writelines(str(l))
+                file.write(f"{l}\n")
 
-        with open(f'metricas/txts_metrics/loss_val.txt_{session_name}.txt', 'w') as file:
+        with open(f'metricas/txts_metrics/loss_val_{session_name}.txt', 'w') as file:
             for l in listLossVal:
-                file.writelines(str(l))
+                file.write(f"{l}\n")
 
-        with open(f'metricas/txts_metrics/acc_val.txt_{session_name}.txt', 'w') as file:
+        with open(f'metricas/txts_metrics/acc_val_{session_name}.txt', 'w') as file:
             for l in listAccVal:
-                file.writelines(str(l))
+                file.write(f"{l}\n")
 
     else:
         import torch.nn as nn
