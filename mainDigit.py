@@ -298,7 +298,7 @@ def main():
         plt.title("Acurácia na validação")
         plt.savefig(os.path.join(PATH_GRAFICOS, "treino", f"acc_de_val_{graphs_name}.png"), dpi=300)
         plt.show()
-        print(listAccVal)
+        # print(listAccVal)
 
         with open(f'metricas/txts_metrics/loss_treino_{session_name}.txt', 'w') as file:
             for l in listLossTrain:
