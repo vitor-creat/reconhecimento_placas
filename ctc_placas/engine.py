@@ -7,7 +7,6 @@ from tqdm import tqdm
 import collections
 import numpy as np
 import matplotlib.pyplot as plt
-from sklearn.metrics import precision_recall_fscore_support
 import os
 import pandas as pd
 import sys
@@ -68,7 +67,6 @@ class Engine:
             for data, target in tk:
                 data = data.to(device=self.device)
                 target = target.to(device=self.device)
-
                 self.optimizer.zero_grad()
 
                 out, loss = self.model(data, target, criterion=self.criterion)
@@ -106,10 +104,19 @@ class Engine:
             totalLosstrain = np.array(loss_epoch).mean()
             accuracyTotalTrain = np.array(acc_epoch).mean()
             print(f'epoch loss: {totalLosstrain:.4f} | epoch acc: {accuracyTotalTrain:.4f}')
+            # acurácia dos hits. 112 é o total de elementos dentro da lista
+            accHits_train = output_train.hits / 112
             # calcula as metricas de precisão, recall e f1 score no treino
             precision_train = output_train.hits / (output_train.hits + (output_train.substitutions + output_train.insertions))
             recall_train = output_train.hits / (output_train.hits + output_train.substitutions + output_train.deletions)
-            f1_score_train = precision_train * recall_train / (precision_train + recall_train)
+            # print(f"hits: {output_train.hits}, substituições: {output_train.substitutions}, insersões: {output_train.insertions}")
+            print(f"Precisão do treinamento: {precision_train}")
+            print(f"Recall do treinamento: {recall_train}")
+            print(f"Acurácia de Hits no treinamento: {accHits_train}")
+            if precision_train + recall_train == 0.0:
+                f1_score_train = 0.0
+            else:
+                f1_score_train = precision_train * recall_train / (precision_train + recall_train)
 
             totalLossVal = 0.0
             totalAccVal = 0.0
@@ -125,6 +132,7 @@ class Engine:
                     outputs, loss_val = self.model(image, label, criterion=self.criterion)
                     
                     totalLossVal += loss_val.item()
+                    predictions = self._decode_ctc(outputs, label)
                     predictions_val = self._decode_ctc(outputs, label)
 
                     
@@ -136,10 +144,17 @@ class Engine:
                     labels_val.extend(label)
                     preds_val.extend(predictions_val)
                     pbar.set_postfix(loss=f"{loss.item():.4f}", acc=accuracy.item())
+            accHits_val = output_val.hits / 112
             # calcula as metricas de precisão, recall e f1 score na validação
             precision_val = output_val.hits / (output_val.hits + (output_val.substitutions + output_val.insertions))
             recall_val = output_val.hits / (output_val.hits + output_val.substitutions + output_val.deletions)
-            f1_score_val = precision_val * recall_val / (precision_val + recall_val)
+            print(f"Precisão da validação: {precision_train}")
+            print(f"Recall do validação: {recall_train}")
+            if precision_val + recall_val == 0.0:
+                f1_score_val = 0.0
+            else:
+                f1_score_val = precision_val * recall_val / (precision_val + recall_val)
+
             self.metrics_history.append({
                 "epoch": epoch + 1, 
                 "acc_train": acc.item(),
@@ -156,8 +171,8 @@ class Engine:
             })
             os.makedirs("metrics", exist_ok=True)
             pd.DataFrame(self.metrics_history).to_csv(f"metrics/metricas_treinamento_{session_name}.csv", index=False)
-            self.visualize_sample(image[0], predictions_val[0], epoch)
-
+            # print(type(precision_val))
+            self.visualize_sample(image[0], predictions[0], epoch)
             totalLossVal /= len(val_dataloader)
             totalAccVal /= len(val_dataloader)
             
@@ -172,7 +187,11 @@ class Engine:
 
     def visualize_sample(self, tensor, pred, epoch):
         image = T.ToPILImage()(tensor[0].cpu())
+        # print(type(pred[pred > 0]))
+        # print(pred[pred > 0])
+        # input()
         pred = pred[pred > 0]
+        
         pred_name = ''.join([self.mapping_inv[int(i)] for i in pred.cpu().numpy()])
         image.save(os.path.join(self.val_vis, f'epoch_{epoch}_{pred_name}.png'))
 
@@ -203,7 +222,7 @@ class Engine:
         image = Image.open(image).convert('L')
         transform_val = T.Compose([
             T.Resize((64, 256)),
-            T.ToTensor(),
+            T.ToTensor()
         ])
         image_tensor = transform_val(image)
         image_tensor = image_tensor.unsqueeze(0)

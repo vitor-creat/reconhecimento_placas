@@ -30,7 +30,7 @@ from utils import save_model, load_model
 
 
 parser = argparse.ArgumentParser(description='Treinar modelo CTC para reconhecimento de placas')
-parser.add_argument('--epochs', type=int, default=10, help='Número de épocas')
+parser.add_argument('--epochs', type=int, default=16, help='Número de épocas')
 parser.add_argument('--batch-size', type=int, default=16, help='Tamanho do batch')
 parser.add_argument('--learning-rate', type=float, default=1e-4, help='Taxa de aprendizado')
 parser.add_argument('--data-path', type=str, default='/media/vitor/Dados/tbFcZE-RodoSol-ALPR/images/cars-br', help='Caminho para os dados')
@@ -139,10 +139,10 @@ criterion = nn.CTCLoss()
 
 engine = Engine(model, optimizer, criterion,device=DEVICE, epochs=epochs, mapping_inv=mapping_inv, experiment_name=args.experiment_name)
 engine.fit(train_loader, test_loader)
-outs, loss = engine.evaluate(test_loader)
+# outs, loss = engine.evaluate(test_loader)
 
 
-print('Loss de validação: ', loss)
+# print('Loss de validação: ', loss.item())
 # print(outs)
 
 
