@@ -33,7 +33,7 @@ parser = argparse.ArgumentParser(description='Treinar modelo CTC para reconhecim
 parser.add_argument('--epochs', type=int, default=16, help='Número de épocas')
 parser.add_argument('--batch-size', type=int, default=16, help='Tamanho do batch')
 parser.add_argument('--learning-rate', type=float, default=1e-4, help='Taxa de aprendizado')
-parser.add_argument('--data-path', type=str, default='/media/vitor/Dados/tbFcZE-RodoSol-ALPR/images/cars-br', help='Caminho para os dados')
+parser.add_argument('--data-path', type=str, default='/media/vitor/Dados/datasets-plate-vision/tbFcZE-RodoSol-ALPR/images/cars-br', help='Caminho para os dados')
 parser.add_argument('--yolo-weights', type=str, default='best.pt', help='Caminho para os pesos do modelo YOLO')
 parser.add_argument('--experiment-name', type=str, default='results', help='Nome do experimento')
 
