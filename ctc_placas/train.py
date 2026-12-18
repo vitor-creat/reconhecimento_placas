@@ -33,7 +33,7 @@ parser = argparse.ArgumentParser(description='Treinar modelo CTC para reconhecim
 parser.add_argument('--epochs', type=int, default=16, help='Número de épocas')
 parser.add_argument('--batch-size', type=int, default=16, help='Tamanho do batch')
 parser.add_argument('--learning-rate', type=float, default=1e-4, help='Taxa de aprendizado')
-parser.add_argument('--data-path', type=str, default='/media/vitor/Dados/tbFcZE-RodoSol-ALPR/images/cars-br', help='Caminho para os dados')
+parser.add_argument('--data-path', type=str, default='/media/vitor/Dados/datasets-plate-vision/tbFcZE-RodoSol-ALPR/images/', help='Caminho para os dados')
 parser.add_argument('--yolo-weights', type=str, default='best.pt', help='Caminho para os pesos do modelo YOLO')
 parser.add_argument('--experiment-name', type=str, default='results', help='Nome do experimento')
 
@@ -61,16 +61,19 @@ detect_model = YOLO(Path(yolo_weights))
 
 # detect_model = YOLO(Path(".", "ctc_placas",'detection', 'best.pt'))
 
-data = sorted(glob.glob(os.path.join(ds_path, '*.jpg')))
+data = sorted(glob.glob(os.path.join(ds_path, '**','*.jpg'), recursive=True))
 dataTxt = []
 for d in data:
     dataTxt.append(d.replace('jpg', 'txt'))
 
 path = ds_path
 
-
-# print(data[20:30])
-# print(dataTxt[20:30])
+# print(f'data size: {len(data)}')
+# print(f'dataTxt size: {len(data)}')
+# print()
+# print(data[4990:5020])
+# print()
+# print(dataTxt[4990:5020])
 # input()
 
 all_letters = string.ascii_uppercase + string.digits
@@ -90,9 +93,8 @@ images = []
 labels = []
 datas = collections.defaultdict(list)
 for d, arquivo_txt in zip(data, dataTxt):
-    x = d.split('/')[-1]
-
-
+    x = d.replace(path, "")
+    # print(x)
     placa = []
     with open(arquivo_txt, "r") as f:
         placa = f.readlines()
